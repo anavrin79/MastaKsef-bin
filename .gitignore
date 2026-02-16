@@ -1,0 +1,6 @@
+# release binaries
+*.zip
+*.exe
+*.msi
+*.7z
+*.rar
